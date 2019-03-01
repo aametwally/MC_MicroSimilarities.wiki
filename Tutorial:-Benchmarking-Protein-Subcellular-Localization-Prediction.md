@@ -128,7 +128,7 @@ The command line should become:
 
 ## Cross-Validation Settings
 
-Finally, we specify the `k` parameter as the number of folds of our leave-one-out stratified cross-validation.
+Finally, we specify the `k` parameter as the number of folds of our stratified k-fold cross-validation.
 So the final command line becomes:
 ```
 ./MC_pipeline -k 10 --grouping nogrouping -s [propensity,rf_mcs,knn_mcs] -c cos -m mc -o 1 -f deeploc_loc DATASET_FOLDER/deeploc/deeploc_data.fasta 
